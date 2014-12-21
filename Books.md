@@ -82,4 +82,6 @@ Have
 * John Christopher: The City of Lead and Gold (The Tripods Trilogy)
 * Jack Zipes: The Complete Fairy Tales of the Brothers Grimm
 * J.K. Rowling: Harry Potter and the Goblet of Fire
-* 
+* Dorothy Kunhardt: pat the bunny
+* Jan Brett: The Mitten
+* Smriti Prasadam-Halls: Hello, Bugs!
