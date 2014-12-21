@@ -8,4 +8,78 @@ Want
 
 Have
 ----
-* coming soon (haha)
+* Bill Martin and Eric Carle: Brown Bear, Brown Bear, What Do You See?
+* Tana Hoban: Black & White
+* Eric Carle: The Very Hungry Caterpillar
+* Dr. Seuss: Fox in Socks
+* Dr. Seuss: Hop on Pop
+* Dr. Seuss: One Fish Two Fish
+* Dr. Seuss: The Cat in the Hat
+* Dr. Seuss: Green Eggs And Ham
+* Xavier Deneux: Numbers
+* Maurice Sendak: Where the Wild Things Are
+* George Saunders: The Very Persistent Gappers of Frip
+* Shel Silverstein: The Giving Tree
+* Patrick Ching: The Story of Hina
+* Lynne Tuft: The Grapes Grow Sweet
+* Margery Williams: The Velveteen Rabbit
+* Patricia Thomas: There Are Rocks in My Socks
+* Odds Bodkin: The Crane Wife
+* Colin Thompson: The Last Alchemist
+* Jennifer Armstron: Pockets
+* Nancy Tillman: On the Night You Were Born
+* Ruth Park: The Muddle-Headed Wombat is Very Bad
+* Uri Shulevitz: What Is a Wise Bird like you doing in a Silly tale like this?
+* Esphyr Slobodkina: Caps For Sale
+* Shirley Rousseau Murphy: Wind Child
+* Jan Slepian and Ann Seidler: The Roaring Dragon of Redrose
+* Lynn Cullen: The Mightiest Heart
+* Reeve Lindbergh: Grandfather's Lovesong
+* Eve Merriam: The Wise Woman and Her Secret
+* Pija Lindenbaum: Bridget and the Gray Wolves
+* Quentin Blake: Mrs. Armitage and the Big Wave
+* Bruce Hale: The Legend of the Laughing Gecko
+* Richard Kennedy: The Dark Princess
+* Watty Piper: The Little Engine That Could
+* Ruth Park: The Muddle-headed Wombat (four stories)
+* Arnold Lobel: The Frog and Toad Treasury (three stories)
+* A.A. Milne: The House at Pooh Corner
+* Mo Willems: Don't Let the Pigeons Drive the Bus
+* Mo Willems: The Pigeon Finds a Hot Dog
+* Mo Willems: Don't Let the Pigeon Stay Up Late
+* Ruth Krauss: The Carrot Seed
+* Leo Lionni: A color of his own
+* Elizabeth Rose: Daft Doggerels
+* Elizabeth Rose: Dotty Ditties
+* Shel Silverstein: A Light in the Attic
+* Jon Klassen: This Is Not My Hat
+* Jon Klassen: I Want My Hat Back
+* Leo Lionni: Inch by Inch
+* Ian Falconer: Olivia and the Fairy Princesses
+* Shel Silverstein: The Giving Tree
+* Robert Munsch: The Paper Bag Princess
+* Judi Barrett: Cloudy With a Change of Meatballs
+* Leo Lionni: the alphabet tree
+* Leo Lionni: Where?
+* Sandra Boynton: Moo, Baa, La La La
+* Avery Monsen and Jory John: All my friends are dead
+* Richard Evan Schwartz: You Can Count on Monsters
+* Gillian Shields: When the World Was Waiting for You
+* Delphine Badreddine and Aurelie Guillerey: Tell Me About Colors, Shapes, and Opposites
+* Philip Pullman: The Golden Compass
+* Roald Dahl: Les bruixes
+* Tove Jansson: Comet in Moominland
+* Tove Jansson: Moominland Midwinter
+* Norton Juster: The Phantom Tollbooth
+* Adam Gidwitz: A Tale Dark & Grimm
+* Philip Pullman: The Subtle Knife
+* Philip Pullman: The Amber Spyglass
+* Isaac Bashevis Singer: When Shlemiel Went To Warsaw
+* L.M. Montgomery: Anne of Green Gables
+* Richard Adams: Watership Down
+* John D. Fitzgerald: The Great Brain
+* John Christopher: The White Mountain (The Tripods Trilogy)
+* John Christopher: The City of Lead and Gold (The Tripods Trilogy)
+* Jack Zipes: The Complete Fairy Tales of the Brothers Grimm
+* J.K. Rowling: Harry Potter and the Goblet of Fire
+* 
