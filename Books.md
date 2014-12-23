@@ -85,3 +85,6 @@ Have
 * Dorothy Kunhardt: pat the bunny
 * Jan Brett: The Mitten
 * Smriti Prasadam-Halls: Hello, Bugs!
+* Mac Barnett: Extra Yarn
+* Mo Willems: No dejes que la Paloma conduzca el autobus
+* Mo Willems: La Paloma encuentra un perro caliente
