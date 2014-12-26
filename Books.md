@@ -90,3 +90,4 @@ Have
 * Mo Willems: La Paloma encuentra un perro caliente
 * Little Duck finger puppet book
 * Eric Hill: Where's Spot?
+* Adele Geras: My Grandmother's Stories
