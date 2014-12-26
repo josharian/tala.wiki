@@ -88,3 +88,5 @@ Have
 * Mac Barnett: Extra Yarn
 * Mo Willems: No dejes que la Paloma conduzca el autobus
 * Mo Willems: La Paloma encuentra un perro caliente
+* Little Duck finger puppet book
+* Eric Hill: Where's Spot?
