@@ -67,12 +67,10 @@ Have
 * Shel Silverstein: A Light in the Attic
 * Jon Klassen: This Is Not My Hat
 * Jon Klassen: I Want My Hat Back
-
 * Ian Falconer: Olivia and the Fairy Princesses
 * Shel Silverstein: The Giving Tree
 * Robert Munsch: The Paper Bag Princess
 * Judi Barrett: Cloudy With a Change of Meatballs
-
 * Sandra Boynton: Moo, Baa, La La La
 * Avery Monsen and Jory John: All my friends are dead
 * Richard Evan Schwartz: You Can Count on Monsters
