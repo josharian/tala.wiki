@@ -15,6 +15,7 @@ Have
 * Anne Gutman and Georg Hallensleben: Mommy Hugs
 * Bill Martin and Eric Carle: Brown Bear, Brown Bear, What Do You See?
 * Charley Harper: ABC's
+* Patrick McDonnell: Hug Time
 * Tana Hoban: Black & White
 * Eric Carle: The Very Hungry Caterpillar
 * Eric Carle: My First Book of Animal Sounds
@@ -51,23 +52,27 @@ Have
 * Ruth Park: The Muddle-headed Wombat (four stories)
 * Arnold Lobel: The Frog and Toad Treasury (three stories)
 * A.A. Milne: The House at Pooh Corner
+* Hervé Tullet: The Game of Mirrors
 * Mo Willems: Don't Let the Pigeons Drive the Bus
 * Mo Willems: The Pigeon Finds a Hot Dog
 * Mo Willems: Don't Let the Pigeon Stay Up Late
 * Ruth Krauss: The Carrot Seed
 * Leo Lionni: A color of his own
+* Leo Lionni: Inch by Inch
+* Leo Lionni: the alphabet tree
+* Leo Lionni: Where?
+* Leo Lionni: When?
 * Elizabeth Rose: Daft Doggerels
 * Elizabeth Rose: Dotty Ditties
 * Shel Silverstein: A Light in the Attic
 * Jon Klassen: This Is Not My Hat
 * Jon Klassen: I Want My Hat Back
-* Leo Lionni: Inch by Inch
+
 * Ian Falconer: Olivia and the Fairy Princesses
 * Shel Silverstein: The Giving Tree
 * Robert Munsch: The Paper Bag Princess
 * Judi Barrett: Cloudy With a Change of Meatballs
-* Leo Lionni: the alphabet tree
-* Leo Lionni: Where?
+
 * Sandra Boynton: Moo, Baa, La La La
 * Avery Monsen and Jory John: All my friends are dead
 * Richard Evan Schwartz: You Can Count on Monsters
