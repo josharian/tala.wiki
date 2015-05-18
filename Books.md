@@ -2,15 +2,22 @@ Want
 ----
 * Your favorite children's book
 * Classic children's books from other cultures
-* Dr. Seuss
+* chicken soup with rice
+* Are you my mother
+* Runaway bunny 
 * More by Mo Willems
 * Harold and the Purple Crayon
 
 Have
 ----
+* Jen Arena and Blanca Gómez: Besos for Baby
+* Margaret Wise Brown: Goodnight Moon
+* Anne Gutman and Georg Hallensleben: Mommy Hugs
 * Bill Martin and Eric Carle: Brown Bear, Brown Bear, What Do You See?
+* Charley Harper: ABC's
 * Tana Hoban: Black & White
 * Eric Carle: The Very Hungry Caterpillar
+* Eric Carle: My First Book of Animal Sounds
 * Dr. Seuss: Fox in Socks
 * Dr. Seuss: Hop on Pop
 * Dr. Seuss: One Fish Two Fish
@@ -89,5 +96,6 @@ Have
 * Mo Willems: No dejes que la Paloma conduzca el autobus
 * Mo Willems: La Paloma encuentra un perro caliente
 * Little Duck finger puppet book
+* Little Polar Bear finger puppet book
 * Eric Hill: Where's Spot?
 * Adele Geras: My Grandmother's Stories
