@@ -4,6 +4,7 @@ Want
 * Classic children's books from other cultures
 * chicken soup with rice
 * Are you my mother
+* possum magic
 * Runaway bunny 
 * More by Mo Willems
 * Harold and the Purple Crayon
@@ -102,3 +103,9 @@ Have
 * Little Polar Bear finger puppet book
 * Eric Hill: Where's Spot?
 * Adele Geras: My Grandmother's Stories
+* Rebecca Johnson. Cheeky Kookaburra.
+* Rebecca Johnson. Brave Koala.
+* Rebecca Johnson. Grandpa Kangaroo.
+* Rebecca Johnson. Splash the Platypus.
+* Mem Fox. Koala Lou.
+* Kerry Argent. One Woolly Wombat.
