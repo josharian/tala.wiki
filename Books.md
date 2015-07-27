@@ -20,11 +20,6 @@ Have
 * Bill Martin and Eric Carle: Brown Bear, Brown Bear, What Do You See?
 * Eric Carle: The Very Hungry Caterpillar
 * Eric Carle: My First Book of Animal Sounds
-* Dr. Seuss: Fox in Socks
-* Dr. Seuss: Hop on Pop
-* Dr. Seuss: One Fish Two Fish
-* Dr. Seuss: The Cat in the Hat
-* Dr. Seuss: Green Eggs And Ham
 * Xavier Deneux: Numbers
 * Hervé Tullet: The Game of Mirrors
 * Ruth Krauss: The Carrot Seed
@@ -34,24 +29,11 @@ Have
 * Leo Lionni: Where?
 * Leo Lionni: When?
 * Gillian Shields: When the World Was Waiting for You
-* Ian Falconer: Olivia and the Fairy Princesses
-* Shel Silverstein: The Giving Tree
-* Robert Munsch: The Paper Bag Princess
-* Judi Barrett: Cloudy With a Change of Meatballs
 * Sandra Boynton: Moo, Baa, La La La
 * Sandra Boynton: Blue Hat, Green Hat
-* Dorothy Kunhardt: pat the bunny
+* Dorothy Kunhardt: Pat the Bunny
 * Jan Brett: The Mitten
 * Smriti Prasadam-Halls: Hello, Bugs!
-* Mac Barnett and Jon Klassen: Extra Yarn
-* Mac Barnett and Jon Klassen: Sam and Dave Dig a Hole
-* Jon Klassen: This Is Not My Hat
-* Jon Klassen: I Want My Hat Back
-* Mo Willems: Don't Let the Pigeons Drive the Bus
-* Mo Willems: The Pigeon Finds a Hot Dog
-* Mo Willems: Don't Let the Pigeon Stay Up Late
-* Mo Willems: No dejes que la Paloma conduzca el autobus
-* Mo Willems: La Paloma encuentra un perro caliente
 * Little Duck finger puppet book
 * Little Polar Bear finger puppet book
 * Little Monkey finger puppet book
@@ -61,13 +43,26 @@ Have
 * Jimmy Fallon: Your Baby's First Word Will Be Dada
 * M.G. Schmidt: Jip en Janneke Dieren 
 * Matthew Van Fleet: Fuzzy Yellow Ducklings
-* Adele Geras: My Grandmother's Stories
-* Rebecca Johnson. Cheeky Kookaburra.
-* Rebecca Johnson. Brave Koala.
-* Rebecca Johnson. Grandpa Kangaroo.
-* Rebecca Johnson. Splash the Platypus.
-* Mem Fox. Koala Lou.
 * Kerry Argent. One Woolly Wombat.
+
+* Dr. Seuss: Fox in Socks
+* Dr. Seuss: Hop on Pop
+* Dr. Seuss: One Fish Two Fish
+* Dr. Seuss: The Cat in the Hat
+* Dr. Seuss: Green Eggs And Ham
+* Ian Falconer: Olivia and the Fairy Princesses
+* Shel Silverstein: The Giving Tree
+* Robert Munsch: The Paper Bag Princess
+* Judi Barrett: Cloudy With a Change of Meatballs
+* Mac Barnett and Jon Klassen: Extra Yarn
+* Mac Barnett and Jon Klassen: Sam and Dave Dig a Hole
+* Jon Klassen: This Is Not My Hat
+* Jon Klassen: I Want My Hat Back
+* Mo Willems: Don't Let the Pigeons Drive the Bus
+* Mo Willems: The Pigeon Finds a Hot Dog
+* Mo Willems: Don't Let the Pigeon Stay Up Late
+* Mo Willems: No dejes que la Paloma conduzca el autobus
+* Mo Willems: La Paloma encuentra un perro caliente
 * Avery Monsen and Jory John: All my friends are dead
 * Richard Evan Schwartz: You Can Count on Monsters
 * Delphine Badreddine and Aurelie Guillerey: Tell Me About Colors, Shapes, and Opposites
@@ -84,7 +79,6 @@ Have
 * Colin Thompson: The Last Alchemist
 * Jennifer Armstron: Pockets
 * Nancy Tillman: On the Night You Were Born
-* Ruth Park: The Muddle-Headed Wombat is Very Bad
 * Uri Shulevitz: What Is a Wise Bird like you doing in a Silly tale like this?
 * Esphyr Slobodkina: Caps For Sale
 * Shirley Rousseau Murphy: Wind Child
@@ -97,18 +91,28 @@ Have
 * Bruce Hale: The Legend of the Laughing Gecko
 * Richard Kennedy: The Dark Princess
 * Watty Piper: The Little Engine That Could
+* Rebecca Johnson. Cheeky Kookaburra.
+* Rebecca Johnson. Brave Koala.
+* Rebecca Johnson. Grandpa Kangaroo.
+* Rebecca Johnson. Splash the Platypus.
+* Mem Fox. Koala Lou.
+
 * Ruth Park: The Muddle-headed Wombat (four stories)
+* Ruth Park: The Muddle-Headed Wombat is Very Bad
 * Arnold Lobel: The Frog and Toad Treasury (three stories)
 * A.A. Milne: The House at Pooh Corner
+* Adele Geras: My Grandmother's Stories
+
 * Elizabeth Rose: Daft Doggerels
 * Elizabeth Rose: Dotty Ditties
 * Shel Silverstein: A Light in the Attic
-* Philip Pullman: The Golden Compass
+
 * Roald Dahl: Les bruixes
 * Tove Jansson: Comet in Moominland
 * Tove Jansson: Moominland Midwinter
 * Norton Juster: The Phantom Tollbooth
 * Adam Gidwitz: A Tale Dark & Grimm
+* Philip Pullman: The Golden Compass
 * Philip Pullman: The Subtle Knife
 * Philip Pullman: The Amber Spyglass
 * Isaac Bashevis Singer: When Shlemiel Went To Warsaw
