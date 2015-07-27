@@ -14,10 +14,10 @@ Have
 * Jen Arena and Blanca Gómez: Besos for Baby
 * Margaret Wise Brown: Goodnight Moon
 * Anne Gutman and Georg Hallensleben: Mommy Hugs
-* Bill Martin and Eric Carle: Brown Bear, Brown Bear, What Do You See?
 * Charley Harper: ABC's
 * Patrick McDonnell: Hug Time
 * Tana Hoban: Black & White
+* Bill Martin and Eric Carle: Brown Bear, Brown Bear, What Do You See?
 * Eric Carle: The Very Hungry Caterpillar
 * Eric Carle: My First Book of Animal Sounds
 * Dr. Seuss: Fox in Socks
@@ -26,7 +26,54 @@ Have
 * Dr. Seuss: The Cat in the Hat
 * Dr. Seuss: Green Eggs And Ham
 * Xavier Deneux: Numbers
+* Hervé Tullet: The Game of Mirrors
+* Ruth Krauss: The Carrot Seed
+* Leo Lionni: A color of his own
+* Leo Lionni: Inch by Inch
+* Leo Lionni: the alphabet tree
+* Leo Lionni: Where?
+* Leo Lionni: When?
+* Gillian Shields: When the World Was Waiting for You
+* Ian Falconer: Olivia and the Fairy Princesses
+* Shel Silverstein: The Giving Tree
+* Robert Munsch: The Paper Bag Princess
+* Judi Barrett: Cloudy With a Change of Meatballs
+* Sandra Boynton: Moo, Baa, La La La
+* Sandra Boynton: Blue Hat, Green Hat
+* Dorothy Kunhardt: pat the bunny
+* Jan Brett: The Mitten
+* Smriti Prasadam-Halls: Hello, Bugs!
+* Mac Barnett and Jon Klassen: Extra Yarn
+* Mac Barnett and Jon Klassen: Sam and Dave Dig a Hole
+* Jon Klassen: This Is Not My Hat
+* Jon Klassen: I Want My Hat Back
+* Mo Willems: Don't Let the Pigeons Drive the Bus
+* Mo Willems: The Pigeon Finds a Hot Dog
+* Mo Willems: Don't Let the Pigeon Stay Up Late
+* Mo Willems: No dejes que la Paloma conduzca el autobus
+* Mo Willems: La Paloma encuentra un perro caliente
+* Little Duck finger puppet book
+* Little Polar Bear finger puppet book
+* Little Monkey finger puppet book
+* Eric Hill: Where's Spot?
+* Eric Hill: Spot's First Walk
+* Rod Campbell: Dear Zoo
+* Jimmy Fallon: Your Baby's First Word Will Be Dada
+* M.G. Schmidt: Jip en Janneke Dieren 
+* Matthew Van Fleet: Fuzzy Yellow Ducklings
+* Adele Geras: My Grandmother's Stories
+* Rebecca Johnson. Cheeky Kookaburra.
+* Rebecca Johnson. Brave Koala.
+* Rebecca Johnson. Grandpa Kangaroo.
+* Rebecca Johnson. Splash the Platypus.
+* Mem Fox. Koala Lou.
+* Kerry Argent. One Woolly Wombat.
+* Avery Monsen and Jory John: All my friends are dead
+* Richard Evan Schwartz: You Can Count on Monsters
+* Delphine Badreddine and Aurelie Guillerey: Tell Me About Colors, Shapes, and Opposites
 * Maurice Sendak: Where the Wild Things Are
+* B.J. Novak: The Books With No Pictures
+* A.B. Paterson: Mulga Bill's Bicycle
 * George Saunders: The Very Persistent Gappers of Frip
 * Shel Silverstein: The Giving Tree
 * Patrick Ching: The Story of Hina
@@ -53,30 +100,9 @@ Have
 * Ruth Park: The Muddle-headed Wombat (four stories)
 * Arnold Lobel: The Frog and Toad Treasury (three stories)
 * A.A. Milne: The House at Pooh Corner
-* Hervé Tullet: The Game of Mirrors
-* Mo Willems: Don't Let the Pigeons Drive the Bus
-* Mo Willems: The Pigeon Finds a Hot Dog
-* Mo Willems: Don't Let the Pigeon Stay Up Late
-* Ruth Krauss: The Carrot Seed
-* Leo Lionni: A color of his own
-* Leo Lionni: Inch by Inch
-* Leo Lionni: the alphabet tree
-* Leo Lionni: Where?
-* Leo Lionni: When?
 * Elizabeth Rose: Daft Doggerels
 * Elizabeth Rose: Dotty Ditties
 * Shel Silverstein: A Light in the Attic
-* Jon Klassen: This Is Not My Hat
-* Jon Klassen: I Want My Hat Back
-* Ian Falconer: Olivia and the Fairy Princesses
-* Shel Silverstein: The Giving Tree
-* Robert Munsch: The Paper Bag Princess
-* Judi Barrett: Cloudy With a Change of Meatballs
-* Sandra Boynton: Moo, Baa, La La La
-* Avery Monsen and Jory John: All my friends are dead
-* Richard Evan Schwartz: You Can Count on Monsters
-* Gillian Shields: When the World Was Waiting for You
-* Delphine Badreddine and Aurelie Guillerey: Tell Me About Colors, Shapes, and Opposites
 * Philip Pullman: The Golden Compass
 * Roald Dahl: Les bruixes
 * Tove Jansson: Comet in Moominland
@@ -93,19 +119,4 @@ Have
 * John Christopher: The City of Lead and Gold (The Tripods Trilogy)
 * Jack Zipes: The Complete Fairy Tales of the Brothers Grimm
 * J.K. Rowling: Harry Potter and the Goblet of Fire
-* Dorothy Kunhardt: pat the bunny
-* Jan Brett: The Mitten
-* Smriti Prasadam-Halls: Hello, Bugs!
-* Mac Barnett: Extra Yarn
-* Mo Willems: No dejes que la Paloma conduzca el autobus
-* Mo Willems: La Paloma encuentra un perro caliente
-* Little Duck finger puppet book
-* Little Polar Bear finger puppet book
-* Eric Hill: Where's Spot?
-* Adele Geras: My Grandmother's Stories
-* Rebecca Johnson. Cheeky Kookaburra.
-* Rebecca Johnson. Brave Koala.
-* Rebecca Johnson. Grandpa Kangaroo.
-* Rebecca Johnson. Splash the Platypus.
-* Mem Fox. Koala Lou.
-* Kerry Argent. One Woolly Wombat.
+
