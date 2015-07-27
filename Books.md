@@ -43,7 +43,7 @@ Have
 * Jimmy Fallon: Your Baby's First Word Will Be Dada
 * M.G. Schmidt: Jip en Janneke Dieren 
 * Matthew Van Fleet: Fuzzy Yellow Ducklings
-* Kerry Argent. One Woolly Wombat.
+* Kerry Argent. One Woolly Wombat
 
 * Dr. Seuss: Fox in Socks
 * Dr. Seuss: Hop on Pop
@@ -91,11 +91,11 @@ Have
 * Bruce Hale: The Legend of the Laughing Gecko
 * Richard Kennedy: The Dark Princess
 * Watty Piper: The Little Engine That Could
-* Rebecca Johnson. Cheeky Kookaburra.
-* Rebecca Johnson. Brave Koala.
-* Rebecca Johnson. Grandpa Kangaroo.
-* Rebecca Johnson. Splash the Platypus.
-* Mem Fox. Koala Lou.
+* Rebecca Johnson. Cheeky Kookaburra
+* Rebecca Johnson. Brave Koala
+* Rebecca Johnson. Grandpa Kangaroo
+* Rebecca Johnson. Splash the Platypus
+* Mem Fox. Koala Lou
 
 * Ruth Park: The Muddle-headed Wombat (four stories)
 * Ruth Park: The Muddle-Headed Wombat is Very Bad
